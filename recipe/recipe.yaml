@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.0"
+  version: "1.1.1"
 
 package:
   name: negspacy
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/n/negspacy/negspacy-${{ version }}.tar.gz
-  sha256: 13d8c4d7bd1b9f5c7e83bc1d7e4689ca70ace3232b8b0c38c22a3807fc0b9a1f
+  sha256: 4d36d6a6d71e678ed8435a916efc5784bbfcab8bf26362074c7f51631bb5115f
 
 build:
   number: 0
